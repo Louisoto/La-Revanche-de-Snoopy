@@ -3,10 +3,6 @@
 #include "procedure_niveau.h"
 #include <stdio.h>
 
-struct coordonnees {
-    int x, y;
-};
-
 int niveau1() {
     struct coordonnees coor_snoopy;
     coor_snoopy.x = 5;
@@ -25,7 +21,7 @@ int niveau2() {
     struct coordonnees coor_snoopy;
     coor_snoopy.x = 5;
     coor_snoopy.y = 5;
-    int balle = 1;
+    int balle = 0;
     char niveau2[11][11];
     creationniveau2(niveau2, &coor_snoopy);
     int score_niveau_2 = procedure_niveau(niveau2, &coor_snoopy, balle);
@@ -54,7 +50,7 @@ int niveau4() {
     coor_snoopy.x = 5;
     coor_snoopy.y = 5;
     int balle = 0;
-    char niveau4[13][11];
+    char niveau4[11][11];
     creationniveau4(niveau4, &coor_snoopy);
     int score_niveau_4 = procedure_niveau(niveau4, &coor_snoopy, balle);
     if (score_niveau_4 != 0) {

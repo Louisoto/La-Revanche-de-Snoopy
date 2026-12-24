@@ -2,10 +2,6 @@
 #include <stdio.h>
 #include <conio.h>
 
-struct coordonnees {
-    int x, y;
-};
-
 char obtenir_deplacement() {
     return getch();
 }

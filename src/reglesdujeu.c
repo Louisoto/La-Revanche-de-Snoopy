@@ -15,11 +15,11 @@ int reglesdujeu() {
     printf("d. Types de blocs :\n");
     printf(" Au cours des niveaux, vous pourrez rencontrer 3 types de blocs :\n"
            " - les blocs poussables : vous pouvez les deplacer une fois dans une direction precise. Cependant, vous ne pouvez pas les faire sortir du niveau,\n"
-           " - les blocs cassables : vous pouvez les casser en appuyant sur la touche \"c\". Le passage sera alors libre.\n"
-           " - les blocs pieges : si vous touchez un bloc piege, la partie s'arrête car vous avez perdu.\n\n");
+           " - les blocs cassables : vous pouvez les casser en appuyant sur la touche \"w\". Le passage sera alors libre.\n"
+           " - les blocs pieges : si vous touchez un bloc piege, la partie s'arrete car vous avez perdu.\n\n");
     printf("e. Gestion du temps :\n");
     printf(" Chaque niveau aura un timer initialise a 120 secondes. Si le timer atteint 0, vous perdez une vie.\n\n");
-    printf("f. Methode de sportification :\n");
+    printf("f. Methode de scorification :\n");
     printf(" Outre le fait de reussir un niveau dans le temps limite, vous aurez un score si vous reussissez. Le score est calcule en fonction du temps restant a la fin du niveau.\n"
            " Au fur et a mesure des niveaux, vos scores s'additionneront pour former le score final.\n\n");
     printf("g. Sauvegarde et chargement d'une partie\n");
@@ -27,7 +27,7 @@ int reglesdujeu() {
            " Il vous sera demande de donner un nom du fichier de sauvegarde, puis vous serez redirige vers le menu principal.\n"
            " Pour retrouver une partie sauvegardee, il faudra selectionner \"Charger une partie\" dans le menu principal\n"
            " Vous pourrez alors recuperer la partie de votre choix en donnant le nom du fichier de sauvegarde correspondant.\n\n");
-    printf("h. Acceder à un niveau :\n");
+    printf("h. Acceder a un niveau :\n");
     printf(" Chaque niveau sera accessible par un mot de passe unique. Vous pourrez donc acceder au niveau si vous connaissez le mot de passe.\n\n");
     printf("i. Mode pause :\n");
     printf(" Pour mettre en pause votre partie, il faudra appuyer sur la touche \"p\". Ainsi, le timer s'arretera, et il redemarrera si vous appuyez de nouveau sur \"p\".\n\n");

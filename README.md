@@ -1,23 +1,50 @@
-Introduction
+# Snoopy's Revenge
 
-Welcome to "Snoopy's Revenge," a console-based puzzle game inspired by the classic Gameboy game "Snoopy's Magic Show" from 1990. This project is part of an academic assignment for the ING1 semester. The objective of the game is to collect 4 birds within a time limit while avoiding obstacles and a constantly moving ball.
-Project Overview
+A console puzzle game in C, inspired by the Game Boy game *Snoopy's Magic Show* (1990).
 
-"Snoopy's Revenge" is a text-based game where players control Snoopy to collect birds while navigating through various obstacles. The game features multiple levels, a scoring system, and options to save and load game progress.
-Key Features
+First-year engineering school project at ECE Paris (late 2023).
 
-    Gameplay: Navigate through levels to collect birds while avoiding a moving ball and other obstacles.
-    Levels: Multiple levels with increasing difficulty.
-    Scoring: Earn points based on the time taken to complete each level.
-    Save/Load: Save your progress and resume from the last saved point.
-    Password System: Access specific levels directly using passwords.
+## The game
 
-Game Mechanics
+Snoopy must catch the 4 birds of each level in less than 120 seconds. There are 4 levels and 3 lives.
 
-    Snoopy's Movement: Move Snoopy using arrow keys, navigating through a grid-based level.
-    Ball Movement: The ball moves diagonally and poses a threat to Snoopy.
-    Objectives: Collect all birds within the time limit to advance to the next level.
+| Symbol | Meaning |
+|---|---|
+| `S` | Snoopy |
+| `Y` | Bird to catch |
+| `@` | Solid block |
+| `c` | Breakable block |
+| `^` `v` `<` `>` | Block that can be pushed once, in that direction |
+| `&` | Trap: lose a life |
+| `o` | Moving ball (level 3): lose a life |
+| `H` | Extra life |
 
-Development
+| Key | Action |
+|---|---|
+| `z` `q` `s` `d` | Move up, left, down, right |
+| `w`, then Enter | Break a block, when asked |
+| `p` | Pause |
+| `f` | Save the game |
+| `x` | Quit the level |
 
-This project was developed in C as part of an academic exercise. The codebase is modular, with separate files for different game components, ensuring easy maintenance and scalability.
+Each level also has a password: `Aramis`, `Athos`, `Artagnan`, `Porthos`. The faster you finish, the higher the score.
+
+## Build and run
+
+The game uses `windows.h` and `conio.h`, so it runs on Windows only. Open the folder in CLion, or use CMake with a C compiler such as MinGW:
+
+```
+cmake -S . -B build
+cmake --build build
+```
+
+## Files
+
+| File | Role |
+|---|---|
+| `main.c` | Menu and best scores |
+| `src/procedure_niveau.c` | Game loop |
+| `src/affichage_niveaux.c` | Level maps and display |
+| `src/block.c`, `src/deplacement.c` | Blocks and moves |
+| `src/sauvegarde.c` | Save and load |
+| `src/timer.c`, `src/vie.c` | Timer and lives |

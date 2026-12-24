@@ -16,7 +16,7 @@ int main() {
 
     while (choix > 0 && choix < 7) {
         printf("1. Regles du jeu\n"
-               "2. Lancer un nouveau jeu à partir du niveau 1\n"
+               "2. Lancer un nouveau jeu a partir du niveau 1\n"
                "3. Charger une partie\n"
                "4. Mot de passe\n"
                "5. Scores\n"
@@ -52,7 +52,7 @@ int main() {
                 }
                 break;
             case 6:
-                printf("Merci d'avoir joué et à plus tard !");
+                printf("Merci d'avoir joue et a plus tard !");
                 return 0;
         }
     }

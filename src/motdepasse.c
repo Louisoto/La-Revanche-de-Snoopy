@@ -1,10 +1,7 @@
 #include "motdepasse.h"
 #include <stdio.h>
 #include <string.h>
-#include "niveau1.h"
-#include "niveau2.h"
-#include "niveau3.h"
-#include "niveau4.h"
+#include "niveaux.h"
 
 int motdepasse() {
     char mdpNiv1[20] = "Aramis";
